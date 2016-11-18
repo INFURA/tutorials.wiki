@@ -1,8 +1,8 @@
 We will teach you,
 
-* [How to setup your IPFS API to accept (or deny) CORS requests](https://github.com/INFURA/private-wiki/wiki/IPFS-and-CORS#configuration-of-cors).
-* [How to test your configuration](https://github.com/INFURA/private-wiki/wiki/IPFS-and-CORS#testing-your-configuration).
-* [How to test your Gateway GET CORS Configuration](https://github.com/INFURA/private-wiki/wiki/IPFS-and-CORS#testing-your-gateway-get-cors-configuration).
+* [How to setup your IPFS API to accept (or deny) CORS requests](https://github.com/INFURA/tutorials/wiki/IPFS-and-CORS#configuration-of-cors).
+* [How to test your configuration](https://github.com/INFURA/tutorials/wiki/IPFS-and-CORS#testing-your-configuration).
+* [How to test your Gateway GET CORS Configuration](https://github.com/INFURA/tutorials/wiki/IPFS-and-CORS#testing-your-gateway-get-cors-configuration).
 
 ### Configuration of CORS
 
